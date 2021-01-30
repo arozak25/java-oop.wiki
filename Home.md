@@ -108,6 +108,78 @@ Saat kita membuat object, maka object itu akan independen.
 - Biar aman, sebelum casts, kita type check dulu (cek tipe datanya) dengan keyword instanceOf
 - hasil cek dari instanceOf itu Boolean, klo true sesuai kalo false gak sesuai
 
+Variable Hiding
+- masalah yg terjadi ketika nama field di class child sama dengan nama field di class parent
+- field tidak bisa di override, ketika nama field yang sama dibuat ulang di class child, itu artinya variable hiding
+- untuk mengatasinya, kita dapat menggunakan super keyword
+- yang ngebedain variable hiding sama method overriding adalah saat object di casts:
+    - method akan tetap mengakses method overriding
+    - variable akan mengakses variable classnya
+- tidak disarankan memberi nama variabel yang sama di class child
+
+Package
+- pas bikin aplikasi kita pasti akan bikin banyak class
+- java punya fitur package, fitur mirip folder, bisa nyimpen class-class disitu
+- sama kaya folder, package juga bisa nested, caranya pake tanda titik
+- pas nyimpen class dalam package kita wajib masukkin nama package nya di class
+
+Access Modifier
+- adalah kemampuan membuat class, field, method, dan constructor dapat diakses drimana aja
+
+| Modifier    | Class | Package | Subclass | World
+| ----------- | ----- | ------- | -------- | -----
+| public      | Y     | Y       | Y        | Y
+| protected   | Y     | Y       | Y        | N
+| no modifier | Y     | Y       | N        | N
+| private     | N     | N       | N        | N
+
+Public Class
+- bisa diakses darimana aja
+- cuma bisa buat 1 public class di 1 file java
+- nama public class harus sama dengan nama file
+
+Protected Class
+- gabisa diakses dari package yang berbedaProtected Class 
+Private Class
+- cuma bisa diakses oleh class itu sendiri 
+Import
+- kemampuan untuk menggunakan class yang berada di package yang berbeda
+- syaratnya class nya harus public
+- kita bisa mengimport semua class yang ada dalam suatu package dengan memakai *
+- pengecualian -> semua class yang ada di package java.lang itu udah auto import, jadi String, Integer, Long dll. itu udah auto import
+
+Abstract Class
+- abstract class artinya class itu gabisa langsung dibikin sebagi object, cuma bisa diturunkan
+- supaya class jadi abstract class, kita cukup pakai keyword abstarct sebelum keyword class
+- abstract class bisa kita gunakan sebagai kontrak untuk class child
+
+Abstract Method
+- kita bisa bikin abstract method di dalam abstract class
+- pas kita bikin abstract method, kita gaboleh ngisi block method nya
+- artinya abstract method wajib di override di class child
+- abstract method ini gakboleh pake access modifier private
+
+Getter & Setter
+
+Encapsulation
+- memastikan data sensitif sebuah object tersembunyi dari akses luar
+- supaya data objek tetap baik dan valid
+- buat ngecapainya, biasanya kita bikin field menggunakan access modifier private, jadi gabisa diubah dari luar
+- supaya data bisa diubah, kita buat method untuk ngubah dan dapetinn field tersebut
+
+Getter & Setter
+- Di java, best practice dari encapsulation ini dinamakan getter and setter
+- Getter itu function yang dibuat untuk mengambil data field
+- Setter itu function untuk mengubah data field
+- Dengan menambahkan getter & setter ini kita juga bisa menambahkan validasi yang dibutuhkan saat mengubah data
+
+| Tipe Data	| Getter Method	| Setter Method
+| --------------|---------------|---------------
+| boolean	| isXxx()	| setXxx(boolean value)
+| primitif	| getXxxx()	| setXxx(primitif value)
+| Object	| getXxxx()	| setXxx(Object value)
+
+
 
 
 
