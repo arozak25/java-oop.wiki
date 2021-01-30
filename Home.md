@@ -133,7 +133,7 @@ Saat kita membuat object, maka object itu akan independen.
 | no modifier | Y     | Y       | N        | N
 | private     | N     | N       | N        | N
 
-###Public Class
+### Public Class
 - bisa diakses darimana aja
 - cuma bisa buat 1 public class di 1 file java
 - nama public class harus sama dengan nama file
